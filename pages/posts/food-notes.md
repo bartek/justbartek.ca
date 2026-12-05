@@ -6,6 +6,7 @@ I cook — a lot — for the whole family. These are my notes as they come to me
 It's a combination of culinary discoveries as well as tips that are typically
 applicable to a variety of dishes.
 
+* 12/05/2026: Wife and I are getting into paneer. Never cooked with it much, it has breadth. But I'm beginning with a simple but highly effective [palak paneer](https://www.indianhealthyrecipes.com/palak-paneer-recipe-easy-paneer-recipes-step-by-step-pics/) - the recipe is genuinely simple and the flavour works, plus the base can be used for many other curries. On the weekly right now.
 * 07/05/2026: Summer meals I'm into: Herby things! Herby pasta salad, misc. herbs pureed and topped on everything, "dipping" dinners. Compote (strawberry & red currant thus far). Steamed rice, broiled fish, egg on top.
 * 05/23/2026: My kid's favourite pesto pasta begins with parsley & spinach (usually frozen as we use it for smoothies). Add lemon (1/2 works for a meal which serves 3-4), some toasted walnuts, parmesan, salt, pepper. Blitz with some pasta water. Done!
 * 02/13/2026: Put it on a bed of hummus! Roast meat, veggies, pita are all well served laying on a swirling pool of hummus.
